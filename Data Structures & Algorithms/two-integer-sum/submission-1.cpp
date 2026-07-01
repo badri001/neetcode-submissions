@@ -1,0 +1,68 @@
+class Solution {
+public:
+    vector<int> twoSum(vector<int>& nums, int target) {
+        
+        for(int i=0 ; i<nums.size()-1 ; i++ ) {
+		int complement =  target - nums[i] ;
+		for(int j=i+1 ; j<nums.size(); j++) {
+		    cout<<complement<<nums[j]<<endl ;
+			if(complement == nums[j]) {
+              return{i,j};
+			}
+		}
+	}
+    }
+};
+
+// TC : o(n^2);
+// #include <iostream>
+// #include <vector>
+
+// using namespace std;
+
+
+// vector<int> twoSums(vector<int>& nums, int target) {
+// // std::vector<int> twoSums(std::vector<int>& nums, int target) {
+//     cout<<"invoked";
+//     cout<<nums.size();
+//     vector<int> arr; 
+    
+    
+//     for(int i=0 ; i<nums.size()-1 ; i++ ) {
+// 		int complement =  target - nums[i] ;
+// 		for(int j=i+1 ; j<nums.size(); j++) {
+// 		    cout<<complement<<nums[j]<<endl ;
+// 			if(complement == nums[j]) {
+//                 arr.push_back(i);
+//                 arr.push_back(j); 
+//                 return arr;
+// 			}
+// 		}
+// 	}
+	
+// 	return {0,0};
+// };
+
+
+// int main() {
+
+
+// //   Input:
+// // nums = [3,4,5,6], target = 7
+
+// // Output: [0,1]
+
+
+
+
+// 	vector<int> nums = {4, 5, 6};
+// 	int target = 10 ;
+// 	vector<int> res = twoSums(nums, target);
+// 	for(int i:res) {
+// 	    std::cout << i;
+// 	}
+
+
+	
+
+// }
